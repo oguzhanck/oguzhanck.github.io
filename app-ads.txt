@@ -11,6 +11,7 @@ e-planning.net, 6a7f877127485fdb, RESELLER, c1ba615865ed87b2
 netmarvel.com, 1011828, RESELLER, ca3509163a633862
 odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
 playwire.com, 1018531, RESELLER
+playdigo.com, 1965, RESELLER
 verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
 smartadserver.com, 4525, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 4610, RESELLER, 060d053dcf45cbf3
