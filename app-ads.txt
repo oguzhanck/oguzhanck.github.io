@@ -1,5 +1,6 @@
 ownerdomain=oguzhanck.github.io
 ironsrc.com, 697857, DIRECT
+google.com, pub-2108323311511941, DIRECT, f08c47fec0942fa0
 brightmountainmedia.com, 2686958, RESELLER
 conversantmedia.com, 41024, RESELLER, 03113cd04947736d
 opera.com, pub6148735850944, RESELLER, 55a0c5fd61378de3
