@@ -35,8 +35,8 @@
     <p><strong>How we ask.</strong> In all of these countries except Türkiye, Nigeria and Kenya, the first launch shows the
       notice ("Welcome!", where you accept the Terms of Use) and right after it the "Your choices" card with two switches, both
       off until you turn them on: ads and gameplay statistics. Before your answer, no ad library and no part of Firebase
-      (Analytics, Crashlytics, Remote Config or the installation ID they use) starts; gameplay statistics and error reports start only after a yes to statistics, on
-      the basis of your consent, and the game's settings (below) after your answer, whatever it is. In Türkiye, Nigeria and Kenya the
+      (Analytics, Crashlytics or the installation ID they use) starts; gameplay statistics and error reports start only after a yes
+      to statistics, on the basis of your consent. In Türkiye, Nigeria and Kenya the
       notice comes at the first launch and the ads question comes right before the first rewarded ad you choose to watch;
       gameplay statistics run on our legitimate interest after the notice, and you can turn them off in Settings. In all of these
       countries Firebase starts only after the notice (in Türkiye, Nigeria and Kenya from version 1.0.5; version 1.0.4 starts it
@@ -81,10 +81,6 @@
         5(2)(f)); where statistics need your consent, your consent. Like the statistics, in these countries they start only
         after the notice (and where statistics need consent, after your yes), and they stop when you turn off gameplay
         statistics.</li>
-      <li><strong>Game settings (versions up to 1.0.6 only).</strong> Firebase Remote Config downloads the game's settings (for example its balance)
-        with a Firebase installation ID. Purpose: running and tuning the game. Basis: performing our agreement with you
-        (KVKK Art. 5(2)(c)). In these countries it starts only after the notice and, where the first-launch card is shown, after your
-        answer to it, whatever it is; it keeps running when statistics are off. It sends no gameplay events.</li>
       <li><strong>Advertising ID and ad interactions.</strong> The game has no forced ads: you never have to watch an ad to
         play, and a full-screen ad is shown only when you choose to watch one for a reward. From version 1.0.8, a small banner ad
         can also be shown at the top of the screen during a game; it does not stop the game. Ads come through Unity LevelPlay, Unity's mediation service, and the ad networks it works
@@ -112,7 +108,7 @@
 
     <h2>Who receives it</h2>
     <ul>
-      <li>Google (Firebase Analytics, Crashlytics, Remote Config), processing on our behalf.</li>
+      <li>Google (Firebase Analytics, Crashlytics), processing on our behalf.</li>
       <li>Unity LevelPlay (Unity Technologies, with ironSource) and the ad networks it works with: ironSource Ads (until 31
         December 2026), Unity Ads and Google AdMob (not for players in Switzerland, Norway, Iceland and the United Kingdom),
         which use ad data for their own advertising purposes.</li>
@@ -162,7 +158,7 @@
     <p>In the game, Settings &gt; More Settings &gt; Delete My Data deletes everything the game keeps on your device (including
       your privacy choices and the age range from the app store, if it gave one) and gives Google Analytics a new ID for the
       game, so the gameplay statistics already sent are no longer linked to it; they stay at Firebase until they expire (up to
-      14 months). Error reports and game settings keep their Firebase installation ID; error reports expire after 90 days.
+      14 months). Error reports keep their Firebase installation ID and expire after 90 days.
       Uninstalling the game deletes what is on your device too. For anything else, write to
       <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a>; we answer within 30 days, free of charge. If your
       request is refused or not answered, you can complain to the Personal Data Protection Board (Kişisel Verileri Koruma
@@ -188,7 +184,7 @@
     <p>We may update this policy; the date below shows the latest version. When the data the game uses changes (for example
       a new ad network), this policy changes with the same update. If purchases come with an update, this policy will
       say what they need before they are offered.</p>
-    <p class="muted">Last updated: 24 December 2026</p>
+    <p class="muted">Last updated: 25 December 2026</p>
   </section>
 
   <section id="tr" class="lang-section" lang="tr">
@@ -212,9 +208,8 @@
     <p><strong>Nasıl soruyoruz.</strong> Bu ülkelerin Türkiye, Nijerya ve Kenya dışındakilerinde oyun ilk açılışta aydınlatmayı
       ("Hoş geldin!", Kullanım Koşulları'nı kabul ettiğiniz kart) ve hemen ardından iki anahtarlı "İzinlerin" kartını gösterir:
       reklamlar ve oyun istatistikleri; ikisi de siz açana kadar kapalıdır. Cevabınızdan önce hiçbir reklam kitaplığı ve
-      Firebase'in hiçbir parçası (Analytics, Crashlytics, Remote Config ya da kullandıkları kurulum kimliği) başlamaz; oyun
-      istatistikleri ve hata kayıtları yalnızca istatistiklere "evet" derseniz, rızanıza dayanarak başlar; oyunun ayarları
-      (aşağıda) ise cevabınızdan sonra, cevap ne olursa olsun. Türkiye, Nijerya ve Kenya'da aydınlatma ilk açılışta gelir, reklam sorusu ise izlemeyi seçtiğiniz ilk ödüllü
+      Firebase'in hiçbir parçası (Analytics, Crashlytics ya da kullandıkları kurulum kimliği) başlamaz; oyun
+      istatistikleri ve hata kayıtları yalnızca istatistiklere "evet" derseniz, rızanıza dayanarak başlar. Türkiye, Nijerya ve Kenya'da aydınlatma ilk açılışta gelir, reklam sorusu ise izlemeyi seçtiğiniz ilk ödüllü
       reklamdan hemen önce; oyun istatistikleri aydınlatmadan sonra meşru menfaatimize dayanarak çalışır ve Ayarlar'dan
       kapatılabilir. Bu ülkelerin hepsinde Firebase yalnızca aydınlatmadan sonra başlar (Türkiye, Nijerya ve Kenya'da 1.0.5
       sürümünden itibaren; 1.0.4 sürümü orada onu daha önce başlatır, ancak aydınlatmaya kadar veri toplama kapalıdır). İki
@@ -260,10 +255,6 @@
         kurulum kimliğiyle Firebase Crashlytics'e gönderilir. Amaç: hataları gidermek. Hukuki sebep: meşru menfaat (KVKK
         m.5/2-f); istatistik için rıza istenen yerlerde rızanız. İstatistikler gibi bu ülkelerde aydınlatmadan sonra (rıza
         istenen yerlerde "evet"inizden sonra) başlar, oyun istatistiklerini kapattığınızda durur.</li>
-      <li><strong>Oyunun ayarları (yalnızca 1.0.6'ya kadarki sürümler).</strong> Firebase Remote Config oyunun ayarlarını (örneğin dengesini) Firebase kurulum
-        kimliğiyle indirir. Amaç: oyunu çalıştırmak ve ayarlamak. Hukuki sebep: sizinle aramızdaki sözleşmenin ifası (KVKK
-        m.5/2-c). Bu ülkelerde aydınlatmadan sonra, ilk açılış kartının gösterildiği yerlerde de kartı cevapladıktan sonra
-        (cevap ne olursa olsun) başlar; istatistikler kapalıyken de çalışır. Oyun olayı göndermez.</li>
       <li><strong>Reklam kimliği ve reklam etkileşimleri.</strong> Oyunda zorunlu reklam yoktur: oynamak için hiçbir zaman reklam
         izlemeniz gerekmez, tam ekran reklam yalnızca ödül için izlemeyi seçtiğinizde gösterilir. 1.0.8 sürümünden itibaren oyun
         sırasında ekranın üstünde küçük bir banner reklam da gösterilebilir; bu reklam oyunu durdurmaz. Reklamlar Unity'nin aracılık (mediation) hizmeti Unity LevelPlay ve birlikte çalıştığı
@@ -292,7 +283,7 @@
 
     <h2>Kimlere aktarıyoruz</h2>
     <ul>
-      <li>Google (Firebase Analytics, Crashlytics, Remote Config): verilerinizi bizim adımıza işleyen "veri işleyen"
+      <li>Google (Firebase Analytics, Crashlytics): verilerinizi bizim adımıza işleyen "veri işleyen"
         sıfatıyla.</li>
       <li>Unity LevelPlay (Unity Technologies, ironSource ile) ve birlikte çalıştığı reklam ağları: ironSource Ads (31 Aralık
         2026'ya kadar), Unity Ads ve Google AdMob (İsviçre, Norveç, İzlanda ve Birleşik Krallık'taki oyuncular için kullanılmaz):
@@ -345,7 +336,7 @@
     <p>Oyunda Ayarlar &gt; Diğer Ayarlar &gt; Verilerimi Sil, oyunun cihazınızda tuttuğu her şeyi (gizlilik seçimleriniz ve
       mağaza verdiyse yaş aralığı dahil) siler ve Google Analytics'e oyun için yeni bir kimlik verir; böylece daha önce
       gönderilen oyun istatistikleri artık bu oyunla ilişkilendirilmez, süreleri dolana kadar (en fazla 14 ay) Firebase'de
-      kalır. Hata kayıtları ve oyunun ayarları Firebase kurulum kimliğini korur; hata kayıtlarının süresi 90 günde dolar. Oyunu
+      kalır. Hata kayıtları Firebase kurulum kimliğini korur ve süreleri 90 günde dolar. Oyunu
       silmek de cihazınızdakileri kaldırır. Diğer başvurularınızı
       <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a> adresine gönderebilirsiniz; en geç 30 gün içinde
       ücretsiz yanıtlarız. Başvurunuz reddedilir ya da yanıtlanmazsa, yanıtı öğrendiğiniz tarihten itibaren 30 gün ve her hâlde
@@ -371,7 +362,7 @@
     <p>Bu metni güncelleyebiliriz; en son sürümü aşağıdaki tarih gösterir. Oyunun kullandığı veriler değişirse (örneğin
       yeni bir reklam ağı), bu metin aynı güncellemeyle değişir. Satın alma bir güncellemeyle gelirse, bu metin
       satın alma sunulmadan önce, onun gerektirdiği bilgileri içerecek şekilde güncellenir.</p>
-    <p class="muted">Son güncelleme: 24 Aralık 2026</p>
+    <p class="muted">Son güncelleme: 25 Aralık 2026</p>
   </section>
 
   <section id="ko" class="lang-section" lang="ko">
@@ -394,7 +385,7 @@
     <h2>2. 개인정보의 처리 목적</h2>
     <p>게임은 다음 목적으로 개인정보를 처리합니다.</p>
     <ul>
-      <li>게임 운영과 게임 설정(밸런스 등)의 적용</li>
+      <li>게임 운영</li>
       <li>게임이 어떻게 플레이되는지 파악하고 게임을 개선(플레이 통계)</li>
       <li>문제 해결(오류 보고)</li>
       <li>광고(이용자가 선택한 보상형 광고와, 1.0.8 버전부터 게임 화면 위쪽의 작은 배너 광고)의 표시·측정·보호와 맞춤형 광고(설정에서
@@ -415,8 +406,6 @@
         기타 설정 &gt; 개인정보 설정</strong>에서 끌 수 있습니다.</li>
       <li><strong>오류 보고.</strong> 게임이 비정상 종료되거나 오류가 생겼을 때의 오류와 기기 정보를 Firebase 설치 ID와 함께
         Firebase Crashlytics로 보냅니다. 플레이 통계를 끄면 함께 멈춥니다. 근거: 정당한 이익(같은 법 제15조제1항제6호).</li>
-      <li><strong>게임 설정(버전 1.0.6까지만).</strong> Firebase Remote Config가 Firebase 설치 ID로 게임의 설정(예: 밸런스)을 내려받습니다. 플레이
-        이벤트는 보내지 않습니다. 근거: 계약 이행(같은 법 제15조제1항제4호).</li>
       <li><strong>광고 ID와 광고 상호작용.</strong> 게임에는 강제 광고가 없습니다. 게임을 하기 위해 광고를 반드시 봐야 하는
         경우는 없으며, 전체 화면 광고(보상형 광고)는 이용자가 보기로 선택할 때만 표시됩니다. 1.0.8 버전부터는 게임 중 화면 위쪽에
         작은 배너 광고도 표시될 수 있으며, 이 광고는 게임을 멈추지 않습니다. 광고는 Unity의 미디에이션 서비스인 Unity LevelPlay와 이와 협력하는 광고 네트워크, 즉 ironSource Ads(2026년
@@ -457,8 +446,8 @@
 
     <h2>6. 개인정보 처리의 위탁</h2>
     <ul>
-      <li><strong>Google LLC</strong>(Firebase Analytics, Firebase Crashlytics, Firebase Remote Config): 플레이 통계, 오류 보고,
-        게임 설정 전송을 개발자를 대신해 처리합니다.</li>
+      <li><strong>Google LLC</strong>(Firebase Analytics, Firebase Crashlytics): 플레이 통계와 오류 보고를
+        개발자를 대신해 처리합니다.</li>
     </ul>
 
     <h2>7. 개인정보의 국외 이전</h2>
@@ -466,13 +455,13 @@
       인터넷을 통해 암호화된 연결(HTTPS)로 이루어집니다. 이전받는 국가에서는 개인정보가 대한민국과 같은 수준으로 보호되지 않을 수
       있습니다.</p>
     <ul>
-      <li><strong>Google LLC</strong>(Firebase Analytics, Crashlytics, Remote Config)
+      <li><strong>Google LLC</strong>(Firebase Analytics, Crashlytics)
         <ul>
           <li>이전 국가: 대한민국 밖(미국, EU)</li>
           <li>이전 항목: 플레이 이벤트, Google Analytics for Firebase의 앱 ID, Firebase 설치 ID, 기기 모델, 운영체제, 언어, 앱
             버전, 국가 또는 지역, 게임 요약, 오류 보고</li>
           <li>이전 시기와 방법: 게임을 하는 동안 수시로, 인터넷을 통한 암호화된 연결(HTTPS)</li>
-          <li>이용 목적: 게임 개선, 문제 해결, 게임 설정 적용</li>
+          <li>이용 목적: 게임 개선, 문제 해결</li>
           <li>보유 기간: 플레이 통계 최대 14개월, 오류 보고 90일</li>
           <li>개인정보 처리방침: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
         </ul>
@@ -502,15 +491,15 @@
     <p><strong>거부 방법과 효과.</strong> 맞춤형 광고는 언제든 <strong>설정 &gt; 기타 설정 &gt; 개인정보 설정</strong>에서 끌 수
       있으며, 끄면 게임은 광고 네트워크에 맞춤형으로 고르지 말라고 알리고 광고는 이용자에게 맞춰 고르지 않습니다. 플레이 통계도 같은
       곳에서 끌 수 있으며, 끄면 이벤트와 오류 보고를 Google로 보내지 않습니다. 어느 쪽이든 게임은 똑같이 이용할 수 있습니다.
-      광고를 준비하고 보여 주기 위한 이전과 게임 설정을 내려받기 위한 이전은 게임 제공에 필요하므로 따로 끄는 설정이 없습니다.
+      광고를 준비하고 보여 주기 위한 이전은 게임 제공에 필요하므로 따로 끄는 설정이 없습니다.
       원하지 않으면 게임 이용을 멈추고 앱을 제거할 수 있으며, 광고 네트워크가 광고 ID에 대해 보유한 정보는 기기 설정에서 광고
       ID를 재설정하거나 광고 개인 맞춤을 꺼서 관리할 수 있습니다.</p>
 
     <h2>8. 개인정보의 파기 절차 및 방법</h2>
     <p>이용자가 게임에서 <strong>설정 &gt; 기타 설정 &gt; 내 데이터 삭제</strong>를 누르면, 게임이 기기에 보관한 모든 것(개인정보
       선택과, 앱 마켓이 알려 준 경우 연령대 포함)을 즉시 삭제하고 Google Analytics에 게임용 새 ID를 줍니다. 이미 보낸 플레이
-      통계는 더 이상 이 게임과 연결되지 않으며, 보유 기간(최대 14개월)이 끝나면 Firebase에서 삭제됩니다. 오류 보고와 게임 설정은
-      Firebase 설치 ID를 유지하며, 오류 보고는 90일 뒤 삭제됩니다. 삭제는 되돌릴 수 없으며 새 게임이 시작됩니다. 게임 앱을
+      통계는 더 이상 이 게임과 연결되지 않으며, 보유 기간(최대 14개월)이 끝나면 Firebase에서 삭제됩니다. 오류 보고는
+      Firebase 설치 ID를 유지하며 90일 뒤 삭제됩니다. 삭제는 되돌릴 수 없으며 새 게임이 시작됩니다. 게임 앱을
       제거해도 기기에 있는 데이터가 지워집니다. 전자적 파일은 복구할 수 없는 방법으로 삭제됩니다.</p>
 
     <h2>9. 정보주체의 권리와 행사 방법</h2>
@@ -535,12 +524,12 @@
     </ul>
 
     <h2>11. 개인정보 자동 수집 장치의 설치·운영 및 거부</h2>
-    <p>게임에 들어 있는 Firebase(Analytics, Crashlytics, Remote Config)와 광고 소프트웨어(Unity LevelPlay, ironSource Ads, Unity
+    <p>게임에 들어 있는 Firebase(Analytics, Crashlytics)와 광고 소프트웨어(Unity LevelPlay, ironSource Ads, Unity
       Ads, Google AdMob)는 다음 식별자를 자동으로 사용합니다.</p>
     <ul>
       <li>광고 ID: 광고의 표시·측정·보호와 맞춤형 광고</li>
       <li>Google Analytics for Firebase의 앱 ID: 플레이 통계</li>
-      <li>Firebase 설치 ID: 오류 보고와 게임 설정</li>
+      <li>Firebase 설치 ID: 오류 보고</li>
     </ul>
     <p>거부 방법: 게임의 <strong>설정 &gt; 기타 설정 &gt; 개인정보 설정</strong>에서 맞춤형 광고와 플레이 통계를 끌 수 있고, 기기
       설정에서 광고 ID를 재설정하거나 광고 개인 맞춤을 끌 수 있습니다. iPhone에서는 Apple의 추적 허용 질문에서 허용하지 않을 수
@@ -598,7 +587,7 @@
     <p>이 처리방침은 바뀔 수 있으며, 아래 날짜가 최신 버전을 나타냅니다. 게임이 사용하는 데이터가 바뀌면(예: 새 광고 네트워크) 같은
       업데이트로 이 처리방침도 바뀝니다. 업데이트로 구매 기능이 생기면, 구매를 제공하기 전에 그에 필요한 사항을 이 처리방침에
       적겠습니다.</p>
-    <p class="muted">최종 수정일: 2026년 12월 22일</p>
+    <p class="muted">최종 수정일: 2026년 12월 25일</p>
   </section>
 
   <section id="ja" class="lang-section" lang="ja">
@@ -610,7 +599,6 @@
       <li><strong>ゲームの進行状況。</strong>盤面、スコアと自己ベスト、毛糸、ねこ、連続記録、設定は利用者の端末にだけ保存されます。本ゲームにはアカウントもオンラインのバックアップもなく、氏名、メールアドレス、連絡先は受け取りません。</li>
       <li><strong>プレイ統計。</strong>ゲームの開始と終了、消したライン、提示・視聴された広告、開いた通知、新しいプレイヤーの最初の手順、動作の滑らかさ（1秒あたりのフレーム数）などのイベントを、Google Analytics for Firebase が本ゲーム用に作るID（アプリインスタンスID）、端末の機種、OS、言語、アプリのバージョン、（IPアドレスから推定した）国または地域、そのIDにひも付く短いゲームの要約（プレイ回数や自己ベストなどの進み具合を範囲で、ねこ、サウンド・振動・バッテリーセーバー・言語・通知の設定、プライバシーの選択）とともに送ります。</li>
       <li><strong>エラー報告。</strong>本ゲームがクラッシュしたりエラーが起きたりしたときは、エラーと端末の情報を Firebase のインストールIDとともに送ります。プレイ統計をオフにすると止まります。</li>
-      <li><strong>ゲームの設定（バージョン 1.0.6 までのみ）。</strong>Firebase Remote Config が Firebase のインストールIDを使って、本ゲームの設定（バランスなど）をダウンロードします。プレイのイベントは送りません。</li>
       <li><strong>広告IDと広告の利用状況。</strong>本ゲームに強制的な広告はありません。遊ぶために広告を見る必要はなく、全画面の広告（リワード広告）は利用者が視聴を選んだときだけ表示されます。バージョン 1.0.8 からは、プレイ中に画面の上部に小さなバナー広告が表示されることがありますが、ゲームが止まることはありません。日本では、初回起動時の同意カードは表示されず、広告は初めから利用者に合わせて選ばれます（パーソナライズ広告）。設定でいつでもオフにできます。iPhone では、Apple のトラッキングの許可も求めます。許可しない場合、本ゲームは利用者を追跡せず、広告はパーソナライズされません。</li>
       <li><strong>国。</strong>各国のプライバシーのルールを選ぶために、本ゲームは国を端末の中だけで読み取ります。Android では SIM カードの国、モバイルネットワークの国、端末の地域設定、iPhone では App Store の国と地域の設定、広告の開始後は広告ネットワークがIPアドレスから判断した国も使います。これらは端末に残り、ほかの目的には使いません。</li>
     </ul>
@@ -630,13 +618,6 @@
         <ul>
           <li>送信される情報: クラッシュとエラーの報告（エラーの内容、端末の機種、OS）、Firebase のインストールID</li>
           <li>利用目的: 不具合を修正するため</li>
-          <li>送信先のプライバシーポリシー: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
-        </ul>
-      </li>
-      <li><strong>送信先: Google LLC</strong>（Firebase Remote Config、バージョン 1.0.6 までのみ）
-        <ul>
-          <li>送信される情報: Firebase のインストールID</li>
-          <li>利用目的: 本ゲームの設定（バランスなど）を取得するため</li>
           <li>送信先のプライバシーポリシー: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
         </ul>
       </li>
@@ -661,12 +642,12 @@
     <ul>
       <li>パーソナライズ広告とプレイ統計: ゲームの<strong>設定 &gt; その他の設定 &gt; プライバシー設定</strong>でオフにできます。パーソナライズ広告をオフにしても広告は表示されますが、利用者に合わせて選ばれません。プレイ統計をオフにすると、Firebase Analytics へのイベントと Firebase Crashlytics へのエラー報告は送られません。</li>
       <li>端末の設定で、広告IDのリセットや広告のパーソナライズのオフができます。iPhone では、Apple のトラッキングの質問で「許可しない」を選べます。</li>
-      <li>広告を準備して表示するための送信と、ゲームの設定を取得するための送信は、ゲームの提供に必要なため、個別にオフにする設定はありません。本ゲームをアンインストールすると、すべての送信が止まります。ゲームの<strong>設定 &gt; その他の設定 &gt; データを削除</strong>で、端末のデータを削除し、送信済みのプレイ統計とのひも付けを解除できます（<a href="../delete/">データの削除方法</a>）。</li>
+      <li>広告を準備して表示するための送信は、ゲームの提供に必要なため、個別にオフにする設定はありません。本ゲームをアンインストールすると、すべての送信が止まります。ゲームの<strong>設定 &gt; その他の設定 &gt; データを削除</strong>で、端末のデータを削除し、送信済みのプレイ統計とのひも付けを解除できます（<a href="../delete/">データの削除方法</a>）。</li>
     </ul>
 
     <h2>4. お問い合わせと変更</h2>
     <p>ご質問は <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a> までお送りください。30日以内に無料でお答えします。このページは変更することがあります。最新の日付は下に表示されます。</p>
-    <p class="muted">最終更新日: 2026年12月22日</p>
+    <p class="muted">最終更新日: 2026年12月25日</p>
   </section>
 
   <section id="fr" class="lang-section" lang="fr">
@@ -692,10 +673,9 @@
     <p><strong>Comment nous demandons.</strong> Dans tous ces pays sauf la Turquie, le Nigeria et le Kenya, le premier lancement
       affiche l'information (« Bienvenue ! », où vous acceptez les Conditions d'utilisation), puis juste après la carte « Tes
       choix » avec deux interrupteurs, tous deux désactivés jusqu'à ce que vous les activiez : les publicités et les statistiques
-      de jeu. Avant votre réponse, aucune bibliothèque publicitaire et aucune partie de Firebase (Analytics, Crashlytics, Remote
-      Config ni l'identifiant d'installation qu'ils utilisent) ne démarre ; les statistiques de jeu et les rapports d'erreur ne
-      démarrent qu'après un oui aux statistiques, sur la base de votre consentement, et les réglages du jeu (voir ci-dessous)
-      après votre réponse, quelle qu'elle soit. En
+      de jeu. Avant votre réponse, aucune bibliothèque publicitaire et aucune partie de Firebase (Analytics, Crashlytics
+      ni l'identifiant d'installation qu'ils utilisent) ne démarre ; les statistiques de jeu et les rapports d'erreur ne
+      démarrent qu'après un oui aux statistiques, sur la base de votre consentement. En
       Turquie, au Nigeria et au Kenya, l'information s'affiche au premier lancement et la question sur les publicités juste avant
       la première publicité avec récompense que vous choisissez de regarder ; les statistiques de jeu fonctionnent après
       l'information, sur la base de notre intérêt légitime, et vous pouvez les désactiver dans les Paramètres. Dans tous ces pays,
@@ -753,11 +733,6 @@
         consentement, votre consentement. Comme les statistiques, dans ces pays, ils ne démarrent qu'après l'information (et là où
         les statistiques demandent un consentement, après votre oui), et ils s'arrêtent lorsque vous désactivez les statistiques
         de jeu.</li>
-      <li><strong>Réglages du jeu (versions jusqu'à 1.0.6 uniquement).</strong> Firebase Remote Config télécharge les réglages du jeu (par exemple son équilibre)
-        avec un identifiant d'installation Firebase. Finalité : faire fonctionner et ajuster le jeu. Base juridique : l'exécution
-        de notre contrat avec vous (art. 5(2)(c) de la KVKK). Dans ces pays, il ne démarre qu'après l'information et, là où la
-        carte du premier lancement s'affiche, après votre réponse, quelle qu'elle soit ; il continue de fonctionner lorsque les
-        statistiques sont désactivées. Il n'envoie aucun événement de jeu.</li>
       <li><strong>Identifiant publicitaire et interactions avec les publicités.</strong> Le jeu n'a aucune publicité imposée :
         vous n'avez jamais besoin de regarder une publicité pour jouer, et une publicité en plein écran ne s'affiche que lorsque
         vous choisissez d'en regarder une pour obtenir une récompense. À partir de la version 1.0.8, une petite bannière
@@ -792,7 +767,7 @@
 
     <h2>Qui reçoit ces données</h2>
     <ul>
-      <li>Google (Firebase Analytics, Crashlytics, Remote Config), qui les traite pour notre compte.</li>
+      <li>Google (Firebase Analytics, Crashlytics), qui les traite pour notre compte.</li>
       <li>Unity LevelPlay (Unity Technologies, avec ironSource) et les réseaux publicitaires avec lesquels il travaille :
         ironSource Ads (jusqu'au 31 décembre 2026), Unity Ads et Google AdMob (sauf pour les joueurs en Suisse, en Norvège, en
         Islande et au Royaume-Uni), qui utilisent les données publicitaires à leurs propres fins publicitaires.</li>
@@ -849,8 +824,8 @@
     <p>Dans le jeu, Paramètres &gt; Autres paramètres &gt; Supprimer mes données supprime tout ce que le jeu conserve sur votre
       appareil (y compris vos choix de confidentialité et la tranche d'âge fournie par la boutique, s'il y en a une) et donne à
       Google Analytics un nouvel identifiant pour le jeu : les statistiques de jeu déjà envoyées ne lui sont plus liées et restent
-      chez Firebase jusqu'à leur expiration (14 mois au plus). Les rapports d'erreur et les réglages du jeu gardent leur
-      identifiant d'installation Firebase ; les rapports d'erreur expirent au bout de 90 jours. Désinstaller le jeu supprime aussi
+      chez Firebase jusqu'à leur expiration (14 mois au plus). Les rapports d'erreur gardent leur
+      identifiant d'installation Firebase et expirent au bout de 90 jours. Désinstaller le jeu supprime aussi
       ce qui se trouve sur votre appareil. Pour toute autre demande, écrivez à
       <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a> ; nous répondons dans un délai de 30 jours,
       gratuitement. Si votre demande est refusée ou reste sans réponse, vous pouvez porter plainte auprès du Conseil turc de
@@ -880,7 +855,7 @@
     <p>Nous pouvons mettre à jour cette politique ; la date ci-dessous indique la dernière version. Lorsque les données utilisées
       par le jeu changent (par exemple un nouveau réseau publicitaire), cette politique change avec la même mise à jour. Si des
       achats arrivent avec une mise à jour, cette politique précisera, avant qu'ils ne soient proposés, ce qu'ils nécessitent.</p>
-    <p class="muted">Dernière mise à jour : 24 décembre 2026</p>
+    <p class="muted">Dernière mise à jour : 25 décembre 2026</p>
   </section>
 
   <section id="es" class="lang-section" lang="es">
@@ -904,9 +879,9 @@
     <p><strong>Cómo preguntamos.</strong> En todos estos países salvo Turquía, Nigeria y Kenia, el primer inicio muestra el aviso
       («¡Hola!», donde usted acepta los Términos de uso) y justo después la tarjeta «Tus opciones» con dos interruptores, ambos
       desactivados hasta que usted los active: los anuncios y las estadísticas de juego. Antes de su respuesta no se inicia
-      ninguna biblioteca de anuncios ni ninguna parte de Firebase (Analytics, Crashlytics, Remote Config ni el identificador de
+      ninguna biblioteca de anuncios ni ninguna parte de Firebase (Analytics, Crashlytics ni el identificador de
       instalación que usan); las estadísticas de juego y los informes de errores solo se inician después de un sí a las
-      estadísticas, con base en su consentimiento, y los ajustes del juego (abajo), después de su respuesta, sea cual sea. En Turquía, Nigeria y Kenia el aviso aparece en el
+      estadísticas, con base en su consentimiento. En Turquía, Nigeria y Kenia el aviso aparece en el
       primer inicio y la pregunta sobre los anuncios justo antes del primer anuncio con recompensa que usted elija ver; las
       estadísticas de juego funcionan después del aviso, con base en nuestro interés legítimo, y puede desactivarlas en los
       Ajustes. En todos estos países, Firebase solo se inicia después del aviso (en Turquía, Nigeria y Kenia a partir de la
@@ -960,11 +935,6 @@
         consentimiento, su consentimiento. Como las estadísticas, en estos países solo se inician después del aviso (y donde las
         estadísticas necesitan consentimiento, después de su sí), y se detienen cuando usted desactiva las estadísticas de
         juego.</li>
-      <li><strong>Ajustes del juego (solo versiones hasta la 1.0.6).</strong> Firebase Remote Config descarga los ajustes del juego (por ejemplo, su equilibrio)
-        con un identificador de instalación de Firebase. Finalidad: hacer funcionar y ajustar el juego. Base jurídica: la
-        ejecución de nuestro contrato con usted (art. 5(2)(c) de la KVKK). En estos países solo se inicia después del aviso y, donde
-        se muestra la tarjeta del primer inicio, después de su respuesta, sea cual sea; sigue funcionando cuando las estadísticas
-        están desactivadas. No envía eventos de juego.</li>
       <li><strong>Identificador de publicidad e interacciones con los anuncios.</strong> El juego no tiene anuncios forzados: nunca
         tiene que ver un anuncio para jugar, y un anuncio a pantalla completa solo se muestra cuando usted elige ver uno a cambio de
         una recompensa. A partir de la versión 1.0.8 también puede mostrarse un pequeño banner publicitario en la parte superior de
@@ -998,7 +968,7 @@
 
     <h2>Quién los recibe</h2>
     <ul>
-      <li>Google (Firebase Analytics, Crashlytics, Remote Config), que los trata por cuenta nuestra.</li>
+      <li>Google (Firebase Analytics, Crashlytics), que los trata por cuenta nuestra.</li>
       <li>Unity LevelPlay (Unity Technologies, con ironSource) y las redes publicitarias con las que trabaja: ironSource Ads (hasta
         el 31 de diciembre de 2026), Unity Ads y Google AdMob (no para jugadores en Suiza, Noruega, Islandia y el Reino Unido), que
         usan los datos publicitarios para sus propios fines publicitarios.</li>
@@ -1053,8 +1023,8 @@
     <p>En el juego, Ajustes &gt; Más ajustes &gt; Borrar mis datos borra todo lo que el juego guarda en su dispositivo (incluidas
       sus opciones de privacidad y el tramo de edad de la tienda, si la tienda dio uno) y da a Google Analytics un nuevo
       identificador para el juego, de modo que las estadísticas de juego ya enviadas dejan de estar vinculadas a él; permanecen en
-      Firebase hasta que caducan (14 meses como máximo). Los informes de errores y los ajustes del juego conservan su
-      identificador de instalación de Firebase; los informes de errores caducan a los 90 días. Desinstalar el juego también borra
+      Firebase hasta que caducan (14 meses como máximo). Los informes de errores conservan su
+      identificador de instalación de Firebase y caducan a los 90 días. Desinstalar el juego también borra
       lo que hay en su dispositivo. Para cualquier otra cosa, escriba a
       <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a>; respondemos en un plazo de 30 días, de forma gratuita.
       Si su solicitud se rechaza o no recibe respuesta, puede presentar una reclamación ante el Consejo turco de Protección de
@@ -1082,7 +1052,7 @@
     <p>Podemos actualizar esta política; la fecha de abajo indica la última versión. Cuando cambian los datos que usa el juego (por
       ejemplo, una nueva red publicitaria), esta política cambia con la misma actualización. Si una actualización trae compras,
       esta política dirá lo que necesitan antes de que se ofrezcan.</p>
-    <p class="muted">Última actualización: 24 de diciembre de 2026</p>
+    <p class="muted">Última actualización: 25 de diciembre de 2026</p>
   </section>
 
   <footer>© 2026 Oğuzhan Çakmak · Nomad Applications · <a href="mailto:feedbacknomad@gmail.com">feedbacknomad@gmail.com</a></footer>
